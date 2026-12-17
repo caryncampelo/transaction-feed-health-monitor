@@ -1,0 +1,5 @@
+# Runtime dependencies (versions verified with Python 3.9)
+fastapi==0.128.8
+uvicorn==0.39.0
+SQLAlchemy==2.0.59
+python-multipart==0.0.20

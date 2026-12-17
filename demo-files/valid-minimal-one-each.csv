@@ -1,0 +1,3 @@
+uid,amountnum,date,original_description,transactionid,accountType,settlement,accountid,identifiers,accountOwnershipType
+user_20001,10.00,2026-12-17,COFFEE SHOP,txn_m001,checking,debit,acct_201,,personal
+user_20002,10.00,2026-12-17,REFUND,txn_m002,checking,credit,acct_202,,personal

@@ -1,0 +1,3 @@
+uid,amountnum,date,original_description,transactionid,accountType,settlement,accountid,identifiers,accountOwnershipType
+user_10002,2500.00,2026-12-17,ACME PAYROLL DIRECT,txn_c001,savings,credit,acct_102,,personal
+user_10004,1200.00,2026-12-17,FREELANCE PAYMENT,txn_c002,checking,credit,acct_104,,business

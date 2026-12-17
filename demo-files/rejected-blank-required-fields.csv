@@ -1,0 +1,6 @@
+uid,amountnum,date,original_description,transactionid,accountType,settlement,accountid,identifiers,accountOwnershipType
+,45.99,2026-12-17,BLANK UID,txn_r001,checking,debit,acct_301,,personal
+user_30002,12.50,2026-12-17,BLANK ACCOUNTID,txn_r002,checking,debit,,,personal
+user_30003,900.00,2026-12-17,BLANK ACCOUNTTYPE,txn_r003,,credit,acct_303,,personal
+user_30004,75.00,2026-12-17,BLANK OWNERSHIP,txn_r004,checking,credit,acct_304,,
+user_30005,20.00,2026-12-17,BLANK TRANSACTIONID,,checking,debit,acct_305,,personal

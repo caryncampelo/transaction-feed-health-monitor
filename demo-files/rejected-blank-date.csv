@@ -1,0 +1,5 @@
+uid,amountnum,date,original_description,transactionid,accountType,settlement,accountid,identifiers,accountOwnershipType
+user_25001,45.99,2026-12-17,WELL FORMED,txn_b001,checking,debit,acct_251,,personal
+user_25002,12.50,,BLANK DATE,txn_b002,checking,debit,acct_252,,personal
+user_25003,900.00,2026-12-17,WELL FORMED,txn_b003,savings,credit,acct_253,,personal
+user_25004,75.00,,BLANK DATE,txn_b004,checking,credit,acct_254,,personal

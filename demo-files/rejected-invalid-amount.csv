@@ -1,0 +1,8 @@
+uid,amountnum,date,original_description,transactionid,accountType,settlement,accountid,identifiers,accountOwnershipType
+user_27001,50.00,2026-12-17,WELL FORMED,txn_a001,checking,debit,acct_271,,personal
+user_27002,0,2026-12-17,ZERO AMOUNT,txn_a002,checking,debit,acct_272,,personal
+user_27003,-25.50,2026-12-17,NEGATIVE AMOUNT,txn_a003,checking,debit,acct_273,,personal
+user_27004,abc,2026-12-17,NOT A NUMBER,txn_a004,savings,credit,acct_274,,personal
+user_27005,,2026-12-17,BLANK AMOUNT,txn_a005,savings,credit,acct_275,,personal
+user_27006,NaN,2026-12-17,NAN AMOUNT,txn_a006,checking,credit,acct_276,,personal
+user_27007,"1,000.00",2026-12-17,THOUSANDS SEPARATOR,txn_a007,checking,credit,acct_277,,personal

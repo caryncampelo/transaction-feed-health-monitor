@@ -1,0 +1,7 @@
+uid,amountnum,date,original_description,transactionid,accountType,settlement,accountid,identifiers,accountOwnershipType
+user_29001,45.99,2026-12-17,FIRST USE,txn_dup1,checking,debit,acct_291,,personal
+user_29002,12.50,2026-12-17,FIRST USE,txn_dup2,checking,debit,acct_292,,personal
+user_29003,900.00,2026-12-17,REUSES txn_dup1,txn_dup1,savings,credit,acct_293,,personal
+user_29004,75.00,2026-12-17,REUSES txn_dup2,txn_dup2,checking,credit,acct_294,,personal
+user_29005,20.00,2026-12-17,REUSES txn_dup2 AGAIN,txn_dup2,checking,debit,acct_295,,personal
+user_29006,33.00,2026-12-17,UNIQUE,txn_dup3,checking,credit,acct_296,,personal

@@ -1,0 +1,4 @@
+uid,amountnum,date,original_description,transactionid,accountType,settlement,accountid,identifiers,accountOwnershipType
+user_10001,45.99,2026-12-17,WHOLE FOODS #412,txn_d001,checking,debit,acct_101,,personal
+user_10003,12.50,2026-12-17,NETFLIX SUBSCRIPTION,txn_d002,checking,debit,acct_103,,personal
+user_10005,89.00,2026-12-17,AMAZON MARKETPLACE,txn_d003,checking,debit,acct_105,,personal

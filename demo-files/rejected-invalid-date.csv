@@ -1,0 +1,5 @@
+uid,amountnum,date,original_description,transactionid,accountType,settlement,accountid,identifiers,accountOwnershipType
+user_26001,45.99,2026-13-45,IMPOSSIBLE MONTH AND DAY,txn_d101,checking,debit,acct_261,,personal
+user_26002,12.50,12/17/2026,US STYLE DATE,txn_d102,checking,debit,acct_262,,personal
+user_26003,900.00,yesterday,NOT A DATE,txn_d103,savings,credit,acct_263,,personal
+user_26004,75.00,2026-12-17,WELL FORMED,txn_d104,checking,credit,acct_264,,personal

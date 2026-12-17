@@ -1,0 +1,196 @@
+{
+  "_comment": "Expected outcome for every synthetic fixture in this directory. Used by backend/tests/test_fixtures.py. Keep in sync with README.md. expected_errors lists (check, row, field); row is null for file-level errors. All data is synthetic.",
+  "fixtures": [
+    {
+      "file": "valid-full-coverage.csv",
+      "category": "valid",
+      "expected_state": "VALID",
+      "coverage_gaps": [],
+      "expected_errors": [],
+      "description": "Debit and credit rows present; every column populated."
+    },
+    {
+      "file": "valid-minimal-one-each.csv",
+      "category": "valid",
+      "expected_state": "VALID",
+      "coverage_gaps": [],
+      "expected_errors": [],
+      "description": "Exactly one debit and one credit row. Shows the coverage rule is zero versus non-zero, with no minimum count."
+    },
+    {
+      "file": "valid-optional-and-open-fields.csv",
+      "category": "valid",
+      "expected_state": "VALID",
+      "coverage_gaps": [],
+      "expected_errors": [],
+      "description": "Blank original_description and identifiers, JSON identifiers, unrestricted accountType values, mixed-case settlement, an ISO date with a time, and an integer amount. All are accepted."
+    },
+    {
+      "file": "valid-missing-credit.csv",
+      "category": "coverage_gap",
+      "expected_state": "HELD_AWAITING_CUSTOMER",
+      "coverage_gaps": ["credit"],
+      "expected_errors": [],
+      "description": "Structurally valid but contains no credit rows."
+    },
+    {
+      "file": "valid-missing-debit.csv",
+      "category": "coverage_gap",
+      "expected_state": "HELD_AWAITING_CUSTOMER",
+      "coverage_gaps": ["debit"],
+      "expected_errors": [],
+      "description": "Structurally valid but contains no debit rows."
+    },
+    {
+      "file": "rejected-missing-columns.csv",
+      "category": "rejected",
+      "expected_state": "REJECTED",
+      "coverage_gaps": [],
+      "expected_errors": [
+        {"check": "missing_column", "row": null, "field": "settlement"},
+        {"check": "missing_column", "row": null, "field": "transactionid"}
+      ],
+      "description": "Header lacks settlement and transactionid."
+    },
+    {
+      "file": "rejected-missing-identifiers-column.csv",
+      "category": "rejected",
+      "expected_state": "REJECTED",
+      "coverage_gaps": [],
+      "expected_errors": [
+        {"check": "missing_column", "row": null, "field": "identifiers"}
+      ],
+      "description": "Only the identifiers column is absent. Its values may be blank, but the column itself must exist."
+    },
+    {
+      "file": "rejected-empty-file.csv",
+      "category": "rejected",
+      "expected_state": "REJECTED",
+      "coverage_gaps": [],
+      "expected_errors": [
+        {"check": "file_empty", "row": null, "field": null}
+      ],
+      "description": "Zero-byte file."
+    },
+    {
+      "file": "rejected-header-only.csv",
+      "category": "rejected",
+      "expected_state": "REJECTED",
+      "coverage_gaps": [],
+      "expected_errors": [
+        {"check": "no_data_rows", "row": null, "field": null}
+      ],
+      "description": "Valid header and no data rows."
+    },
+    {
+      "file": "rejected-bad-encoding.csv",
+      "category": "rejected",
+      "expected_state": "REJECTED",
+      "coverage_gaps": [],
+      "expected_errors": [
+        {"check": "file_encoding", "row": null, "field": null}
+      ],
+      "description": "Contains a Latin-1 byte (0xE9) that is not valid UTF-8."
+    },
+    {
+      "file": "rejected-malformed-rows.csv",
+      "category": "rejected",
+      "expected_state": "REJECTED",
+      "coverage_gaps": [],
+      "expected_errors": [
+        {"check": "malformed_row", "row": 2, "field": null},
+        {"check": "malformed_row", "row": 3, "field": null}
+      ],
+      "description": "Row 2 has an extra field and row 3 is missing fields. Rows 1 and 4 are well formed."
+    },
+    {
+      "file": "rejected-blank-date.csv",
+      "category": "rejected",
+      "expected_state": "REJECTED",
+      "coverage_gaps": [],
+      "expected_errors": [
+        {"check": "invalid_date", "row": 2, "field": "date"},
+        {"check": "invalid_date", "row": 4, "field": "date"}
+      ],
+      "description": "Blank date values on rows 2 and 4."
+    },
+    {
+      "file": "rejected-invalid-date.csv",
+      "category": "rejected",
+      "expected_state": "REJECTED",
+      "coverage_gaps": [],
+      "expected_errors": [
+        {"check": "invalid_date", "row": 1, "field": "date"},
+        {"check": "invalid_date", "row": 2, "field": "date"},
+        {"check": "invalid_date", "row": 3, "field": "date"}
+      ],
+      "description": "2026-13-45 (impossible), 12/17/2026 (not ISO), and 'yesterday'."
+    },
+    {
+      "file": "rejected-invalid-amount.csv",
+      "category": "rejected",
+      "expected_state": "REJECTED",
+      "coverage_gaps": [],
+      "expected_errors": [
+        {"check": "invalid_amount", "row": 2, "field": "amountnum"},
+        {"check": "invalid_amount", "row": 3, "field": "amountnum"},
+        {"check": "invalid_amount", "row": 4, "field": "amountnum"},
+        {"check": "invalid_amount", "row": 5, "field": "amountnum"},
+        {"check": "invalid_amount", "row": 6, "field": "amountnum"},
+        {"check": "invalid_amount", "row": 7, "field": "amountnum"}
+      ],
+      "description": "Rows 2-7: zero, negative, text, blank, NaN, and a value with a thousands separator."
+    },
+    {
+      "file": "rejected-invalid-settlement.csv",
+      "category": "rejected",
+      "expected_state": "REJECTED",
+      "coverage_gaps": [],
+      "expected_errors": [
+        {"check": "invalid_settlement", "row": 2, "field": "settlement"},
+        {"check": "invalid_settlement", "row": 3, "field": "settlement"},
+        {"check": "invalid_settlement", "row": 4, "field": "settlement"}
+      ],
+      "description": "Rows 2-4 use 'purchase', 'transfer', and a blank settlement."
+    },
+    {
+      "file": "rejected-duplicate-transactionid.csv",
+      "category": "rejected",
+      "expected_state": "REJECTED",
+      "coverage_gaps": [],
+      "expected_errors": [
+        {"check": "duplicate_transaction_id", "row": 3, "field": "transactionid"},
+        {"check": "duplicate_transaction_id", "row": 4, "field": "transactionid"},
+        {"check": "duplicate_transaction_id", "row": 5, "field": "transactionid"}
+      ],
+      "description": "txn_dup1 repeats on row 3; txn_dup2 repeats on rows 4 and 5. The first occurrence of each is not flagged."
+    },
+    {
+      "file": "rejected-blank-required-fields.csv",
+      "category": "rejected",
+      "expected_state": "REJECTED",
+      "coverage_gaps": [],
+      "expected_errors": [
+        {"check": "blank_required_field", "row": 1, "field": "uid"},
+        {"check": "blank_required_field", "row": 2, "field": "accountid"},
+        {"check": "blank_required_field", "row": 3, "field": "accountType"},
+        {"check": "blank_required_field", "row": 4, "field": "accountOwnershipType"},
+        {"check": "blank_required_field", "row": 5, "field": "transactionid"}
+      ],
+      "description": "One blank required value per row, a different field each time."
+    },
+    {
+      "file": "rejected-invalid-values.csv",
+      "category": "rejected",
+      "expected_state": "REJECTED",
+      "coverage_gaps": [],
+      "expected_errors": [
+        {"check": "invalid_settlement", "row": 1, "field": "settlement"},
+        {"check": "invalid_amount", "row": 2, "field": "amountnum"},
+        {"check": "duplicate_transaction_id", "row": 2, "field": "transactionid"},
+        {"check": "invalid_date", "row": 3, "field": "date"}
+      ],
+      "description": "Four different problems in one file, all reported in a single pass. Best fixture for the rejection demo."
+    }
+  ]
+}

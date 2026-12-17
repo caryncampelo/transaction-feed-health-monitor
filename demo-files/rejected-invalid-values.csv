@@ -1,0 +1,4 @@
+uid,amountnum,date,original_description,transactionid,accountType,settlement,accountid,identifiers,accountOwnershipType
+user_10001,45.99,2026-12-17,WHOLE FOODS #412,txn_d001,checking,purchase,acct_101,,personal
+user_10002,-500.00,2026-12-17,BAD AMOUNT,txn_d001,savings,debit,acct_102,,personal
+user_10003,12.50,,MISSING DATE,txn_d003,checking,credit,acct_103,,personal

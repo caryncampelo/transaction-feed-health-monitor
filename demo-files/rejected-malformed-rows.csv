@@ -1,0 +1,5 @@
+uid,amountnum,date,original_description,transactionid,accountType,settlement,accountid,identifiers,accountOwnershipType
+user_24001,15.00,2026-12-17,WELL FORMED,txn_f001,checking,debit,acct_241,,personal
+user_24002,15.00,2026-12-17,TOO MANY FIELDS,txn_f002,checking,debit,acct_242,,personal,EXTRA
+user_24003,20.00,2026-12-17,TOO FEW FIELDS,txn_f003,checking,debit
+user_24004,30.00,2026-12-17,WELL FORMED,txn_f004,checking,credit,acct_244,,personal

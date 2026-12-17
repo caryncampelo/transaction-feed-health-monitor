@@ -1,0 +1,44 @@
+# ── Local databases (development and test data) ──────────────────────────────
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+.coverage
+htmlcov/
+
+# ── Node / frontend ──────────────────────────────────────────────────────────
+node_modules/
+frontend/dist/
+e2e/screenshots/
+.vite/
+npm-debug.log*
+
+# ── Raw Kiro chat exports (unredacted; only the sanitized transcript is published)
+kiro-chat-export*
+*.kiro-export.zip
+
+# ── Environment and secrets ──────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Logs and temporary files ─────────────────────────────────────────────────
+*.log
+*.tmp
+.cache/
+
+# ── OS and editor files ──────────────────────────────────────────────────────
+.DS_Store
+.idea/
+.vscode/
+*.swp

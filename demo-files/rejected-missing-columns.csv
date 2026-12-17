@@ -1,0 +1,3 @@
+uid,amountnum,date,original_description,accountType,accountid,identifiers,accountOwnershipType
+user_10001,45.99,2026-12-17,WHOLE FOODS #412,checking,acct_101,,personal
+user_10002,2500.00,2026-12-17,ACME PAYROLL DIRECT,savings,acct_102,,personal

@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Log AI Collaboration History",
+      "trigger": "UserPromptSubmit",
+      "description": "On every user prompt, appends a timestamped entry with the prompt text to ai-collaboration-history/session-log.md. Assistant replies are not available to this hook. Prompts over 2,000 characters are truncated and marked as such.",
+      "action": {
+        "type": "command",
+        "command": "bash .kiro/hooks/log-collaboration.sh",
+        "timeout": 15
+      }
+    }
+  ]
+}
